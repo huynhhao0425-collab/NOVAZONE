@@ -182,6 +182,13 @@ main {
     font-size: 15px;
 }
 
+.Buy-btn:disabled {
+    background: #777;
+    color: white;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
 .game button:hover {
     background: rgb(165, 124, 203);
 }

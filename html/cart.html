@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NOVAZONE-Cart</title>
-    <link rel="stylesheet" href="/NOVAZONE-SPCK/CSS/Cart.css">
+    <link rel="stylesheet" href="/NOVAZONE/CSS/Cart.css">
 </head>
 <body>
     <header>
@@ -33,11 +33,11 @@
 
         <div class="Cart">
 
-            <section class="products">
+            <!-- <section class="products">
 
                 <div class="product">
 
-                    <img src="/NOVAZONE-SPCK/images/Card2.jpg" alt="" width="240px" height="150px">
+                    <img src="/NOVAZONE/images/Card2.jpg" alt="" width="240px" height="150px">
 
                     <div class="infomation">
                         <h3>God of War</h3>
@@ -53,7 +53,7 @@
                 </div>
 
                 <div class="product">
-                    <img src="/NOVAZONE-SPCK/images/Card1.jpg" alt="" width="240px" height="150px">
+                    <img src="/NOVAZONE/images/Card1.jpg" alt="" width="240px" height="150px">
 
                     <div class="infomation">
                         <h3>Elden Ring</h3>
@@ -68,6 +68,10 @@
 
                     <strong>$19.99</strong>
                 </div>
+            </section> -->
+
+            <section class="products" id="cart-products">
+
             </section>
 
             <section class="Summary">
@@ -78,12 +82,12 @@
 
                 <p>
                     <span>Total amount</span>
-                    <strong>$49.98</strong>
+                    <strong id="amount">$0.00</strong>
                 </p>
 
                 <p>
                     <span>Discount</span>
-                    <span>$0.00</span>
+                    <span id="discount">$0.00</span>
                 </p>
 
                 <hr>
@@ -92,11 +96,11 @@
 
                     <span>Total</span>
 
-                    <strong>$49.98</strong>
+                    <strong id="total">$0.00</strong>
 
                 </div>
 
-                <button class="checkout">
+                <button class="checkout" id="checkout">
                     Checkout
                 </button>
                 
@@ -116,6 +120,10 @@
             <a href="About.html">🫆About</a>
         </p>
     </footer>
+
+    <script src="/NOVAZONE/js/Cart.js">
+
+    </script>
 
 </body>
 </html>

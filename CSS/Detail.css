@@ -91,7 +91,7 @@ header a:active{
     margin-top: 2px;
 }
 
-.Detail-game button {
+.Detail-game button a {
     align-self: flex-end;
     margin-top: 20px;
     padding: 7px;
@@ -99,13 +99,33 @@ header a:active{
     border-radius: 6px;
     color: white;
     background: rgb(79, 77, 77);
+    text-decoration: none;
 }
 
-.Detail-game button:hover {
+.Detail-game button a:hover {
     background: rgb(114, 110, 110);
 }
 
-.Detail-game button:active {
+.Detail-game button a:active {
+    background: rgb(93, 91, 91);
+}
+
+.Detail-game button  {
+    align-self: flex-end;
+    margin-top: 20px;
+    padding: 7px;
+    border: 0;
+    border-radius: 6px;
+    color: white;
+    background: rgb(79, 77, 77);
+    text-decoration: none;
+}
+
+.Detail-game button :hover {
+    background: rgb(114, 110, 110);
+}
+
+.Detail-game button :active {
     background: rgb(93, 91, 91);
 }
 
@@ -118,6 +138,8 @@ header a:active{
     background: rgb(144, 67, 216);
     color: white;
     padding: 10px 30px;
+    border-radius: 5px;
+    border: 0;
 }
 
 .Buttons .Buy:hover {

@@ -37,6 +37,8 @@ header a {
     text-decoration: none;
     cursor: pointer;
     color: rgb(44, 44, 44);
+    /* color: white; */
+    margin: 0;
 }
 
 header a:hover{
@@ -52,11 +54,12 @@ header a:active{
     justify-content: space-between;
     align-items: center;
     margin: 15px 30px;
-    background: rgb(129, 64, 189);
+    /* background: rgb(129, 64, 189); */
+    background-image: url("/NOVAZONE/images/Logo5.png");
     padding: 50px;
     border-radius: 15px;
     width: 94%;
-    height: 340px;
+    height: 350px;
 }
 
 .Banner-text {
@@ -68,24 +71,25 @@ header a:active{
 }
 
 .NOVAZONE-Box h2 {
-    font-size: 40px;
+    font-size: 45px;
 }
 
 .NOVAZONE-Box p {
-    font-size: 20px;
+    font-size: 25px;
 }
 
 .NOVAZONE-Box button {
     padding: 18px;
-    margin-top: 10px;
+    margin-top: 15px;
     background: rgb(154, 79, 225);
     color: white;
     font-weight: bold;
     border: 0;
     border-radius: 6px;
-    font-size: 15px;
+    font-size: 18px;
     width: 30%;
     cursor: pointer;
+    height: 60px;
 }
 
 .NOVAZONE-Box button:hover{
@@ -184,6 +188,13 @@ header a:active{
 
 .Buy-btn:active{
     background: rgb(173, 129, 214);
+}
+
+.Buy-btn:disabled {
+    background-color: #777;
+    color: white;
+    cursor: not-allowed;
+    opacity: 0.8;
 }
 
 footer {

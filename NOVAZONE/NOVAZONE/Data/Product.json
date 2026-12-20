@@ -1,0 +1,372 @@
+[
+    {
+        "id": 1,
+        "name": "Elden Ring",
+        "genre": "Action RPG",
+        "downloads": "900.000",
+        "price": "$19.99",
+        "image": "/NOVAZONE/images/Card1.jpg",
+        "rating": "94/100",
+        "releaseDate": "2022-02-25"
+    },
+    {
+        "id": 2,
+        "name": "God of War",
+        "genre": "Action-adventure",
+        "downloads": "750.000",
+        "price": "$29.99",
+        "image": "/NOVAZONE/images/Card2.jpg",
+        "rating": "91/100",
+        "releaseDate": "2018-04-20"
+    },
+    {
+        "id": 3,
+        "name": "Cyberpunk 2077",
+        "genre": "Action RPG",
+        "downloads": "400.000",
+        "price": "$41.99",
+        "image": "/NOVAZONE/images/Card3.jpg",
+        "rating": "88/100",
+        "releaseDate": "2020-12-10"
+    },
+    {
+        "id": 4,
+        "name": "Red Dead Redemption II",
+        "genre": "Action-adventure",
+        "downloads": "780.000",
+        "price": "$35.99",
+        "image": "/NOVAZONE/images/Card4.jpg",
+        "rating": "93/100",
+        "releaseDate": "2018-10-26"
+    },
+    {
+        "id": 5,
+        "name": "Mortal Shell II",
+        "genre": "Action RPG",
+        "downloads": "867.000",
+        "price": "$12.99",
+        "image": "/NOVAZONE/images/Card14.jpg",
+        "rating": "82/100",
+        "releaseDate": "2026-08-20"
+    },
+    {
+        "id": 6,
+        "name": "Tekken 8",
+        "genre": "Fighting",
+        "downloads": "550.000",
+        "price": "$9.99",
+        "image": "/NOVAZONE/images/Card15.jpg",
+        "rating": "89/100",
+        "releaseDate": "2024-01-26"
+    },
+    {
+        "id": 7,
+        "name": "Ghost Watchers",
+        "genre": "Horror, co-op multiplayer",
+        "downloads": "690.000",
+        "price": "$5.99",
+        "image": "/NOVAZONE/images/Card16.jpg",
+        "rating": "78/100",
+        "releaseDate": "2025-07-24"
+    },
+    {
+        "id": 8,
+        "name": "Silent Breath",
+        "genre": "Investigation Horror",
+        "downloads": "640.000",
+        "price": "$15.99",
+        "image": "/NOVAZONE/images/Card17.jpg",
+        "rating": "76/100",
+        "releaseDate": "2026-08-20"
+    },
+    {
+        "id": 9,
+        "name": "Counter-Strike 2",
+        "genre": "FPS",
+        "downloads": "890.000",
+        "price": "$29.99",
+        "image": "/NOVAZONE/images/Card5.jpg",
+        "rating": "85/100",
+        "releaseDate": "2023-09-27"
+    },
+    {
+        "id": 10,
+        "name": "Dota 2",
+        "genre": "MOBA",
+        "downloads": "960.000",
+        "price": "$18.99",
+        "image": "/NOVAZONE/images/Card6.jpg",
+        "rating": "90/100",
+        "releaseDate": "2013-07-09"
+    },
+    {
+        "id": 11,
+        "name": "PUBG: BATTLEGROUNDS",
+        "genre": "Battle Royale",
+        "downloads": "810.000",
+        "price": "$20.99",
+        "image": "/NOVAZONE/images/Card7.jpg",
+        "rating": "87/100",
+        "releaseDate": "2017-12-21"
+    },
+    {
+        "id": 12,
+        "name": "Path of Exile 2",
+        "genre": "Action RPG, Hack and Slash",
+        "downloads": "1.2m",
+        "price": "$10.00",
+        "image": "/NOVAZONE/images/Card8.jpg",
+        "rating": "84/100",
+        "releaseDate": "2024-12-06"
+    },
+    {
+        "id": 13,
+        "name": "Dark Souls III",
+        "genre": "Action RPG",
+        "downloads": "790.000",
+        "price": "$19.99",
+        "image": "/NOVAZONE/images/Card9.jpg",
+        "rating": "92/100",
+        "releaseDate": "2016-04-12"
+    },
+    {
+        "id": 14,
+        "name": "Project Zomboid",
+        "genre": "zombie survival simulation, RPG",
+        "downloads": "835.000",
+        "price": "$49.99",
+        "image": "/NOVAZONE/images/Card13.jpg",
+        "rating": "86/100",
+        "releaseDate": "2013-11-08"
+    },
+    {
+        "id": 15,
+        "name": "Forza Horizon 5",
+        "genre": "Racing",
+        "downloads": "955.000",
+        "price": "$39.99",
+        "image": "/NOVAZONE/images/Card11.jpg",
+        "rating": "89/100",
+        "releaseDate": "2021-11-09"
+    },
+    {
+        "id": 16,
+        "name": "Call of Duty: MWII",
+        "genre": "Action",
+        "downloads": "980.000",
+        "price": "$59.99",
+        "image": "/NOVAZONE/images/Card12.jpg",
+        "rating": "83/100",
+        "releaseDate": "2022-10-28"
+    },
+    {
+        "id": 17,
+        "name": "Crimson Desert Enhanced",
+        "genre": "Open-world, Action-RPG",
+        "downloads": "480.000",
+        "price": "$13.98",
+        "image": "/NOVAZONE/images/Card18.jpg",
+        "rating": "80/100",
+        "releaseDate": "2026-03-19"
+    },
+    {
+        "id": 18,
+        "name": "STAR WARS Zero Company™",
+        "genre": "Turn-Based Tactics, Strategy RPG",
+        "downloads": "620.000",
+        "price": "$8.99",
+        "image": "/NOVAZONE/images/Card19.jpg",
+        "rating": "81/100",
+        "releaseDate": "2026-08-27"
+    },
+    {
+        "id": 19,
+        "name": "The Blood of Dawnwalker",
+        "genre": "Action RPG, Dark Fantasy",
+        "downloads": "405.000",
+        "price": "$7.88",
+        "image": "/NOVAZONE/images/Card20.jpg",
+        "rating": "88/100",
+        "releaseDate": "2026-09-02"
+    },
+    {
+        "id": 20,
+        "name": "Phantom Blade Zero",
+        "genre": "Action RPG, Kungfupunk",
+        "downloads": "670.000",
+        "price": "$25.99",
+        "image": "/NOVAZONE/images/Card21.jpg",
+        "rating": "90/100",
+        "releaseDate": "2026-10-28"
+    },
+    {
+        "id": 21,
+        "name": "Onimusha: Way of the Sword",
+        "genre": "Action-Adventure, Swordplay",
+        "downloads": "250.000",
+        "price": "$30.99",
+        "image": "/NOVAZONE/images/Card22.jpg",
+        "rating": "79/100",
+        "releaseDate": "2026-09-03"
+    },
+    {
+        "id": 22,
+        "name": "Resident Evil Requiem",
+        "genre": "Survival Horror, Action-Adventure",
+        "downloads": "360.000",
+        "price": "$17.99",
+        "image": "/NOVAZONE/images/Card23.jpg",
+        "rating": "85/100",
+        "releaseDate": "2026-02-27"
+    },
+    {
+        "id": 23,
+        "name": "Forza Horizon 6",
+        "genre": "Racing, Sim-cade",
+        "downloads": "590.000",
+        "price": "$11.99",
+        "image": "/NOVAZONE/images/Card24.jpg",
+        "rating": "87/100",
+        "releaseDate": "2026-05-18"
+    },
+    {
+        "id": 24,
+        "name": "Reanimal",
+        "genre": "Survival Horror / Horror Adventure",
+        "downloads": "845.000",
+        "price": "$24.99",
+        "image": "/NOVAZONE/images/Card25.jpg",
+        "rating": "82/100",
+        "releaseDate": "2026-02-13"
+    },
+    {
+        "id": 25,
+        "name": "Palworld",
+        "genre": "Open World, Survival",
+        "downloads": "2.2m",
+        "price": "$14.99",
+        "image": "/NOVAZONE/images/Card26.jpg",
+        "rating": "91/100",
+        "releaseDate": "2024-01-19"
+    },
+    {
+        "id": 26,
+        "name": "Rust",
+        "genre": "Survival, Open World",
+        "downloads": "1.3m",
+        "price": "$7.99",
+        "image": "/NOVAZONE/images/Card27.jpg",
+        "rating": "86/100",
+        "releaseDate": "2018-02-08"
+    },
+    {
+        "id": 27,
+        "name": "Apex Legends",
+        "genre": "FPS, Battle Royale",
+        "downloads": "990.000",
+        "price": "$40.99",
+        "image": "/NOVAZONE/images/Card28.jpg",
+        "rating": "88/100",
+        "releaseDate": "2020-11-04"
+    },
+    {
+        "id": 28,
+        "name": "Outlast 2",
+        "genre": "Survival Horror",
+        "downloads": "1.5m",
+        "price": "$12.98",
+        "image": "/NOVAZONE/images/Card29.jpg",
+        "rating": "90/100",
+        "releaseDate": "2017-04-25"
+    },
+    {
+        "id": 29,
+        "name": "Subnautica",
+        "genre": "Survival, Exploration",
+        "downloads": "1.3m",
+        "price": "$6.99",
+        "image": "/NOVAZONE/images/Card30.jpg",
+        "rating": "84/100",
+        "releaseDate": "2018-01-23"
+    },
+    {
+        "id": 30,
+        "name": "Rainbow Six Siege",
+        "genre": "Tactical FPS",
+        "downloads": "78.000",
+        "price": "$15.00",
+        "image": "/NOVAZONE/images/Card31.jpg",
+        "rating": "96/100",
+        "releaseDate": "2015-12-01"
+    },
+    {
+        "id": 31,
+        "name": "Stardew Valley",
+        "genre": "Farming Simulation",
+        "downloads": "490.000",
+        "price": "$6.00",
+        "image": "/NOVAZONE/images/Card32.jpg",
+        "rating": "83/100",
+        "releaseDate": "2016-02-26"
+    },
+    {
+        "id": 32,
+        "name": "Dead by Daylight",
+        "genre": "Survival Horror",
+        "downloads": "600.000",
+        "price": "$10.07",
+        "image": "/NOVAZONE/images/Card33.jpg",
+        "rating": "89/100",
+        "releaseDate": "2016-06-14"
+    },
+    {
+        "id": 33,
+        "name": "Helldivers 2",
+        "genre": "Co-op, Sci-Fi",
+        "downloads": "500.000",
+        "price": "$8.50",
+        "image": "/NOVAZONE/images/Card34.jpg",
+        "rating": "92/100",
+        "releaseDate": "2024-02-08"
+    },
+    {
+        "id": 34,
+        "name": "The Binding of Isaac: Rebirth",
+        "genre": "Roguelike, Dungeon Crawler",
+        "downloads": "822.000",
+        "price": "$29.99",
+        "image": "/NOVAZONE/images/Card35.jpg",
+        "rating": "86/100",
+        "releaseDate": "2014-11-04"
+    },
+    {
+        "id": 35,
+        "name": "Overwatch",
+        "genre": "Hero Shooter, FPS",
+        "downloads": "454.000",
+        "price": "$9.07",
+        "image": "/NOVAZONE/images/Card36.jpg",
+        "rating": "88/100",
+        "releaseDate": "2016-05-24"
+    },
+    {
+        "id": 36,
+        "name": "Slay the Spire 2",
+        "genre": "Deckbuilder, Roguelike",
+        "downloads": "299.000",
+        "price": "$24.99",
+        "image": "/NOVAZONE/images/Card39.jpg",
+        "rating": "91/100",
+        "releaseDate": "2026-03-05"
+    },
+    {
+        "id": 37,
+        "name": "Monster Hunter Wilds",
+        "genre": "Action RPG",
+        "downloads": "380.000",
+        "price": "$69.99",
+        "image": "/NOVAZONE/images/Card38.jpg",
+        "rating": "87/100",
+        "releaseDate": "2025-02-28"
+    }
+]
